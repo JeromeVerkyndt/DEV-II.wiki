@@ -1,7 +1,7 @@
 # Cahier des charges "Moniteur de sites web"
 ## Présentation du projet:
 ### Client:
-Géraldine Durant développeur web full stack en freelance.
+Géraldine Durand développeur web full stack en freelance.
 ### Contexte:
 Géraldine Durand gérer la maintenance des sites web de ses clients ce qui lui prend beaucoup de temps. Madame Durand voudrait un outil qui lui simplifierait cette tâche. Elle voudrait un outil qui l’aiderait à la surveillance de ses sites web avec un dashboard qui contient la liste de tous ses sites et qui afficherait l’état des ces sites (le site est opérationnel ou le site a un problème).
 ### La Cible:
