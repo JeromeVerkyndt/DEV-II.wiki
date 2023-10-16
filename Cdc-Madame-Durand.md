@@ -9,11 +9,11 @@ La cible est bien évidemment Géraldine Durand pour la maintenance des sites we
 ## Les Objectifs:
 Cet outil va apporter à Madame Durand une grande aide pour la maintenance des sites web. Il va faciliter pour la visualisation et la gestion de l’état de tous les sites web. L’objectif est de faire gagner du temps à Madame Durant pour la gestion de ces sites web.
 ## Les besoins fonctionnels de l'utilisateur:
--Un dashboarde avec la liste des tous les sites à surveiller avec leur état de fonctionnement (si ils vont bien ou si il y a un problème)
--On pourrait avoir des indices sur l’origine du problème quand il y en a un. Par exemple si le problème vient du code, du serveur, de la connectivité et, etc.
--Un autre espace avec une interface en ligne de commande pour pouvoir investiguer sur un site en particulier et voir son état en profondeur grâce aux commandes.
--Comme les sites sont différents et ne fonctionnent pas de la même manière, il faudrait aussi pouvoir configurer les tests à effectuer sur chaque site
--Un système de notification pour avertir avec en cas de problème sur un site. Mais aussi il faudrait pouvoir gérer ses notifications avec le niveau d’urgence pour les weekends et la nuit pour qu'elle ne soit pas trop encombrante.
+* Un dashboarde avec la liste des tous les sites à surveiller avec leur état de fonctionnement (si ils vont bien ou si il y a un problème)
+* On pourrait avoir des indices sur l’origine du problème quand il y en a un. Par exemple si le problème vient du code, du serveur, de la connectivité et, etc.
+* Un autre espace avec une interface en ligne de commande pour pouvoir investiguer sur un site en particulier et voir son état en profondeur grâce aux commandes.
+* Comme les sites sont différents et ne fonctionnent pas de la même manière, il faudrait aussi pouvoir configurer les tests à effectuer sur chaque site
+* Un système de notification pour avertir avec en cas de problème sur un site. Mais aussi il faudrait pouvoir gérer ses notifications avec le niveau d’urgence pour les weekends et la nuit pour qu'elle ne soit pas trop encombrante.
 ## Contraintes techniques:
 L’application devra être codée en python pour que la cliente puisse la déboguer elle-même en cas de problème et gérer aussi sa maintenance, son évolution, etc.
 ## Planning:
