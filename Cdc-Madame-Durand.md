@@ -31,6 +31,6 @@ L’application devra être codée en python pour que la cliente puisse la débo
 ## Planning:
 Une version utilisable en ligne de commande sera disponible pour début novembre. Cette version servira de test pour Madame Durand pour qu’elle puisse tester et donner son feedback et voir s'il y a des fonctions à améliorer ou à ajouter dans les fonctionnalités de base. Pour mis décembre l’application doit être totalement terminer avec sa version graphique pour que madame Durand puise la deployer dans son activité.
 ## MVP:
-Pour le MVP, l’objectif est d’avoir une application en ligne de commande qui afficherait la liste des différents sites et donnerait l’info si le site joignable ou non.
+Pour le MVP, l’objectif est d’avoir une application en ligne de commande qui afficherait la liste des différents sites et donnerait l’info si le site est joignable ou non.
 ## Cadre budgétaire:
 Le budget du projet s’élève à 4000€ hors TVA ce qui équivaut 80€ de l’heure HTVA pour un travail de 50 heures au total. La première échéance budgétaire correspond à la moitié du prix total soit 2000€, lors de la présentation du MVP et le reste à la réception de l’application fini. 
