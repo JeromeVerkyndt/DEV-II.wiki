@@ -9,8 +9,8 @@ La cible du projet serait les jeunes et même les adultes qui viennent jouer aux
 Ce nouveau jeu va apporter aux clients un jeu autonome et simple d’utilisation. Il n’aura pas besoin de lire de longues règles pour comprendre et jouer au jeu, car le jeu dirigera les joueurs dans les étapes à suivre pour jouer.   
 ## Les besoins fonctionnels de l’utilisateur: 
 * Les utilisateurs pourront entrer un pseudo pour se différentier l’un de l’autre. 
-* En suite ils auront accès à la liste des bateaux qu’ils ont avec leurs tailles et d’une représentation de la grille ou il vont devoir placer leurs bateaux. 
-* Pour commencer le premier joueur doit placer tous ses bateau sur la grille en cochant les cases ou il pose des bateaux après avoir validé la pose de tous ses bateaux une nouvel grille vierge remplace l’autre pour que le deuxième joueur puisse aussi poser ses navires. 
+* En suite, ils auront accès à la liste des bateaux qu’ils ont avec leurs tailles et d’une représentation de la grille où il vont devoir placer leurs bateaux. 
+* Pour commencer, le premier joueur doit placer tous ses bateau sur la grille en cochant les cases ou il pose des bateaux après avoir validé la pose de tous ses bateaux une nouvel grille vierge remplace l’autre pour que le deuxième joueur puisse aussi poser ses navires. 
 * Après ça la partie peut vraiment commencer. Chaque joueur aura accès à une grille vierge pour pouvoir pointer chacun son tour les cases où ils souhaitent tirer un missile. 
 * Le nom du joueur a qui c’est le tour de jouer a son nom affiché en haut de sa grille de tire. 
 * Quand un joueur tire un missile la case devient verte si il touche un navire et rouge si son missile ne touche rien. 
