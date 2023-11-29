@@ -24,8 +24,8 @@ Ce nouveau jeu va apporter aux clients un jeu autonome et simple d’utilisation
 * Il devra être lancé sur un ordinateur linux ou une machine virtuelle linux. 
 * Le jeu devra avoir une interface graphique.   
 ## Planning : 
-Pour fin décembre une version utilisable devra être disponible pour que monsieur Pley puisse tester le jeu et voir si il y a des fonctions à améliorer ou à ajouter dans les fonctionnalités de base. Et pour fin janvier une version graphique et complète du jeu doit être disponible pour le retour des étudiants à LLN.   
+Pour fin décembre, une version utilisable devra être disponible pour que monsieur Pley puisse tester le jeu et voir s'il y a des fonctions à améliorer ou à ajouter dans les fonctionnalités de base. Et pour fin janvier, une version graphique et complète du jeu doit être disponible pour le retour des étudiants à LLN.   
 ## MVP : 
-Pour le MVP, l’objectif est d’avoir un jeu programmé en python s’exécutant sur un terminal linux où toutes les actions, comme poser un bateau ou l’envoi de missile, se feront par lignes de commande dans le terminal. Et les infos liées aux actions seront affichées sur le terminal elles aussi. Il n’y aura pas besoin d’interface graphique pour le MVP.   
+Pour le MVP, l’objectif est d’avoir un jeu programmé en python s’exécutant sur un terminal Linux où toutes les actions, comme poser un bateau ou l’envoi de missiles, se feront par ligne de commande dans le terminal. Et les infos liées aux actions seront affichées sur le terminal, elles aussi. Il n’y aura pas besoin d’interface graphique pour le MVP.   
 ## Cadre budgétaire : 
-Le budget du projet s’élève à 1200€ hors TVA ce qui équivaut 80€ de l’heure HTVA pour un travail de 15 heures au total. La première échéance budgétaire correspond à la moitié du prix total soit 600€. La seconde correspond à la présentation du MVP et le reste à la réception du programme fini.
+Le budget du projet s’élève à 1200€ hors TVA ce qui équivaut 80€ de l’heure HTVA pour un travail de 15 heures au total. La première échéance budgétaire correspond à la moitié du prix total, soit 600€. La seconde correspond à la présentation du MVP et le reste à la réception du programme fini.
