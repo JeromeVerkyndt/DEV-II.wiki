@@ -1,3 +1,5 @@
+# Synthèse sur la gestion de projet
+
 Il y a plusieurs façons (méthodes) pour gérer un projet, mais ici, nous allons voir trois types de méthodes souvent utilisées pour la gestion d’un projet. Je vais donc vous expliquer le modèle en cascade, le modèle en V et le cycle en spirale.
 
 ## modèle en cascade
@@ -16,9 +18,7 @@ Le premier modèle est le modèle en cascade. Il consiste à séparer le projet 
 
 * Mise en service : Le produit est finalisé pour pouvoir être mis en service et être utilisé.
 
-
-![](https://www.tuleap.org/wp-content/uploads/2020/11/modèle-cascade.png)
-
+![](https://upload.wikimedia.org/wikipedia/commons/2/23/Modèle_en_cascade_générique.png)
 
 Cette méthode offre une vision claire du projet ainsi que sur les étapes à réaliser ce qui permet une planification facile du projet. Mais par contre la méthode en cascade n’offre pas beaucoup de flexibilité pour corriger ou apporter des changements dans des parties qui ont déjà été réalisé.
 
@@ -34,12 +34,10 @@ Le modèle en V est un peu une amélioration du modèle en cascade. On dit modè
 
 * Les tests de recette : vérifie si le produit correspond bien au besoin exprimé au départ du projet.
 
- 
 ![](https://www.tuleap.org/wp-content/uploads/2021/03/V-Model-FR-2-1-1024x519.png)
+
  
-
 Cette méthode en V a pour but de réduire les erreurs et les problèmes du produit via ces étapes de test consécutives. Elle permet donc d’offrir au client un produit conforme et respectant bien ses exigences. Mais comme le modèle en cascade, le modèle en V n’est pas très flexible.
-
 
 ## Cycle en spirale
 
@@ -53,11 +51,13 @@ Le modèle en spirale reprend les différentes étapes de la méthode en V. Mais
 
 * Analyse des résultats et planification de la prochaine répétition du cycle.
 
- 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Spirale_%28Boehm%2C_1988%29.svg/800px-Spirale_%28Boehm%2C_1988%29.svg.png)
-
 
 Les avantages de cette méthode sont qu'elle permet une grande flexibilité, car on peut apporter des améliorations au projet et réaliser des changements s'il le faut. Mais par contre, cela rend la réalisation plus complexe puisqu'il y a toujours des ajustements à faire, ça peut être une boucle sans fin si on est mal organisé.
 
 ## Source
+* https://fr.wikipedia.org/wiki/Modèle_en_cascade
+* https://www.tuleap.org/fr/gestion-de-projet/10-methodes-et-outils-gestion-de-projet
+* https://fr.wikipedia.org/wiki/Cycle_en_V
+* https://fr.wikipedia.org/wiki/Modèle_en_spirale
  
