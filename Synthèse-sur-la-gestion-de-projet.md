@@ -67,4 +67,5 @@ Les avantages de cette méthode sont qu'elle permet une grande flexibilité, car
 * https://www.tuleap.org/fr/gestion-de-projet/10-methodes-et-outils-gestion-de-projet
 * https://fr.wikipedia.org/wiki/Cycle_en_V
 * https://fr.wikipedia.org/wiki/Modèle_en_spirale
+* https://www.ionos.fr/startupguide/productivite/modele-en-spirale/
  
