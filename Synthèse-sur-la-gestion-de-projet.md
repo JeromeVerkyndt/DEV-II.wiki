@@ -19,6 +19,7 @@ Le premier modèle est le modèle en cascade. Il consiste à séparer le projet 
 * Mise en service : Le produit est finalisé pour pouvoir être mis en service et être utilisé.
 
 ![](https://upload.wikimedia.org/wikipedia/commons/2/23/Modèle_en_cascade_générique.png)
+source image: https://upload.wikimedia.org/wikipedia/commons/2/23/Modèle_en_cascade_générique.png
 
 Cette méthode offre une vision claire du projet ainsi que sur les étapes à réaliser ce qui permet une planification facile du projet. Mais par contre la méthode en cascade n’offre pas beaucoup de flexibilité pour corriger ou apporter des changements dans des parties qui ont déjà été réalisé.
 
