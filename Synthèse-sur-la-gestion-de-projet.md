@@ -2,7 +2,7 @@
 
 Il y a plusieurs façons (méthodes) pour gérer un projet, mais ici, nous allons voir trois types de méthodes souvent utilisées pour la gestion d’un projet. Je vais donc vous expliquer le modèle en cascade, le modèle en V et le cycle en spirale.
 
-## modèle en cascade
+## Modèle en cascade
 
 Le premier modèle est le modèle en cascade. Il consiste à séparer le projet en plusieurs étapes. Il faut donc réaliser le projet étapes par étapes, chaque fois qu’une étape est terminée, on passe à l’étape suivante sans pouvoir revenir en arrière sur une étape déjà terminée. C’est de là que vient le nom cascade, car comme l’eau dans une cascade, on descend de palier en palier (étape) sans remonter à contre-courant. Ce modèle se base sur la succession de 6 étapes principales (le modèle peut varier, il peut y avoir plus d’étapes).
 
